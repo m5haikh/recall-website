@@ -594,7 +594,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </span>
         </span>
       </button>
-      <a class="nav-cta" href="#waitlist">Join Waitlist</a>
+      <a class="nav-cta" href="#waitlist">Notify me</a>
     </div>
   </div>
 </nav>
@@ -603,7 +603,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <span class="eyebrow">Now in Beta</span>
+      <span class="eyebrow">Launching in December</span>
       <h1>Read more.<br>Retain <em>what matters.</em></h1>
       <p class="hero-sub">
         You spend hours reading. Most of it fades within a week. Whether you're mid-book or in a slump, Recall gives you a low-pressure way back in. This is your companion for your reading - a quiet space to reflect, discuss ideas, and carry the best of what you read into everyday life.
@@ -624,7 +624,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
       <form class="waitlist-form" id="hero-form">
         <input class="email-input" type="email" placeholder="your@email.com" required id="hero-email" autocomplete="email">
-        <button class="btn" type="submit" id="hero-btn">Join Waitlist</button>
+        <button class="btn" type="submit" id="hero-btn">Notify me at launch</button>
       </form>
       <div class="form-status" id="hero-status"></div>
       <p class="form-note" style="max-width:440px;">Your next great read is waiting.</p>
@@ -736,12 +736,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- ── CTA ── -->
 <section class="dark-cta" id="waitlist">
   <div class="wrap">
-    <span class="eyebrow">Early Access</span>
+    <span class="eyebrow">Launching soon</span>
     <h2>Your reading ritual,<br>with lasting impact.</h2>
     <div class="cta-form-wrap">
       <form class="waitlist-form" id="cta-form">
         <input class="email-input" type="email" placeholder="your@email.com" required id="cta-email" autocomplete="email">
-        <button class="btn" type="submit" id="cta-btn">Join Waitlist</button>
+        <button class="btn" type="submit" id="cta-btn">Notify me at launch</button>
       </form>
     </div>
     <div class="form-status" id="cta-status"></div>
@@ -854,15 +854,15 @@ function wireForm(formId, emailId, btnId, statusId) {
     if (result.ok) {
       form.style.display = 'none';
       status.className = 'form-status ok';
-      status.textContent = "You're on the list. We'll be in touch when your spot is ready.";
+      status.textContent = "You're on the list. We'll email you the day Recall launches.";
       return;
     }
 
     btn.disabled = false;
-    btn.textContent = 'Join Waitlist';
+    btn.textContent = 'Notify me at launch';
     status.className = 'form-status err';
     status.textContent = result.status === 409
-      ? "You're already on the list. We'll be in touch when your spot is ready."
+      ? "You're already on the list. We'll email you the day Recall launches."
       : 'Something went wrong - try again or email us at hello@readingrecall.com';
   });
 }

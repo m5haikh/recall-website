@@ -1,0 +1,12 @@
+// Cloudflare settings for readingrecall.com.
+// Deploy with: npx wrangler deploy
+{
+  "name": "recall-website",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    // Serve the HTML, images and icons in this folder as the website.
+    // /privacy serves privacy.html, the same clean links Vercel gave you.
+    "directory": ".",
+    "html_handling": "auto-trailing-slash"
+  }
+}

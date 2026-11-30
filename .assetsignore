@@ -1,0 +1,11 @@
+# Files in this folder that are not part of the website
+.git
+.expo
+.wrangler
+.DS_Store
+.gitignore
+gitignore
+.assetsignore
+vercel.json
+wrangler.jsonc
+node_modules

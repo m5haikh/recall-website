@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Answers about Recall: how it works, how much time it takes, importing from Goodreads, StoryGraph or Readwise, goals, privacy and how it compares with other reading apps.">
+  <!-- Site icon -->
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#FDF6EE" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111110" media="(prefers-color-scheme: dark)">
+  <!-- Link previews (iMessage, WhatsApp, Slack, LinkedIn, X) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Recall">
+  <meta property="og:title" content="FAQ - Recall">
+  <meta property="og:description" content="Answers about Recall: how it works, how much time it takes, importing from Goodreads, StoryGraph or Readwise, goals, privacy and how it compares with other reading apps.">
+  <meta property="og:url" content="https://readingrecall.com/faq">
+  <meta property="og:image" content="https://readingrecall.com/og-image.png?v=2">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Recall - Read more. Retain what matters.">
+  <link rel="canonical" href="https://readingrecall.com/faq">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-MCN4ZFKN');</script>
+  <!-- End Google Tag Manager -->
+  <title>FAQ - Recall</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap">
+
+  <style>
+:root {
+  --cream: #FDF6EE;
+  --teal: #1A6B5A;
+  --teal-soft: #2A8870;
+  --sand: #E8C99A;
+  --ink: #1E1E1A;
+  --ink-mid: #5C5C55;
+  --ink-soft: #A0A090;
+  --rule: rgba(26,107,90,0.13);
+  --surface: #FFFFFF;
+  --font-d: 'DM Serif Display', Georgia, serif;
+  --font-b: 'DM Sans', system-ui, sans-serif;
+  --w: 720px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --logo-filament: #E8C99A;
+    --cream: #111110;
+    --teal: #2BA88A;
+    --teal-soft: #3CC4A2;
+    --sand: #C4A46A;
+    --ink: #EDEAE2;
+    --ink-mid: #9A9888;
+    --ink-soft: #5C5A50;
+    --rule: rgba(43,168,138,0.14);
+    --surface: #1A1918;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --logo-filament: #E8C99A;
+  --cream: #111110;
+  --teal: #2BA88A;
+  --teal-soft: #3CC4A2;
+  --sand: #C4A46A;
+  --ink: #EDEAE2;
+  --ink-mid: #9A9888;
+  --ink-soft: #5C5A50;
+  --rule: rgba(43,168,138,0.14);
+  --surface: #1A1918;
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--font-b);
+  font-size: 16px;
+  line-height: 1.75;
+  padding: 0 16px;
+}
+
+nav {
+  max-width: var(--w);
+  margin: 0 auto;
+  padding: 28px 0 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-logo {
+  font-family: var(--font-d);
+  font-size: 20px;
+  color: var(--teal);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.nav-back {
+  font-size: 13px;
+  color: var(--ink-soft);
+  text-decoration: none;
+  margin-left: auto;
+  letter-spacing: 0.02em;
+}
+.nav-back:hover { color: var(--teal); }
+
+main {
+  max-width: var(--w);
+  margin: 0 auto;
+  padding-block: 56px 96px;
+}
+
+.doc-header {
+  margin-bottom: 48px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.doc-header h1 {
+  font-family: var(--font-d);
+  font-size: clamp(28px, 5vw, 40px);
+  font-weight: 400;
+  color: var(--ink);
+  margin-bottom: 10px;
+  text-wrap: balance;
+}
+
+.doc-intro {
+  background: var(--surface);
+  border-left: 3px solid var(--teal);
+  border-radius: 0 10px 10px 0;
+  padding: 20px 24px;
+  margin-bottom: 48px;
+  font-size: 15px;
+  color: var(--ink-mid);
+  line-height: 1.7;
+}
+
+section {
+  margin-bottom: 40px;
+}
+
+h2 {
+  font-family: var(--font-d);
+  font-size: 20px;
+  font-weight: 400;
+  color: var(--ink);
+  margin-bottom: 12px;
+}
+
+p {
+  color: var(--ink-mid);
+  margin-bottom: 14px;
+  font-size: 15px;
+}
+
+p:last-child { margin-bottom: 0; }
+
+a { color: var(--teal); text-decoration: underline; text-underline-offset: 3px; }
+a:hover { color: var(--teal-soft); }
+
+.faq {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 40px;
+}
+
+.faq-item {
+  border-bottom: 1px solid var(--rule);
+  background: var(--surface);
+}
+
+.faq-item:last-child {
+  border-bottom: none;
+}
+
+.faq-q {
+  width: 100%;
+  background: none;
+  border: none;
+  padding: 20px 24px;
+  text-align: left;
+  font-family: var(--font-b);
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--ink);
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  line-height: 1.5;
+}
+
+.faq-q:hover { color: var(--teal); }
+
+.faq-icon {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  color: var(--ink-soft);
+  transition: transform 0.2s ease;
+}
+
+.faq-item.open .faq-icon {
+  transform: rotate(45deg);
+  color: var(--teal);
+}
+
+.faq-a {
+  display: none;
+  padding: 0 24px 20px;
+  font-size: 15px;
+  color: var(--ink-mid);
+  line-height: 1.7;
+}
+
+.faq-item.open .faq-a {
+  display: block;
+}
+
+.contact-box {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  padding: 32px 28px;
+}
+
+.contact-box h2 {
+  margin-bottom: 8px;
+}
+
+.contact-box p {
+  margin-bottom: 12px;
+}
+
+.contact-box .email-link {
+  display: inline-block;
+  background: var(--teal);
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  margin-top: 4px;
+}
+
+.contact-box .email-link:hover {
+  background: var(--teal-soft);
+  color: #fff;
+}
+
+footer {
+  max-width: var(--w);
+  margin: 0 auto;
+  padding: 24px 0 40px;
+  border-top: 1px solid var(--rule);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+
+footer a { color: var(--ink-soft); text-decoration: none; }
+footer a:hover { color: var(--teal); }
+
+.faq-a ul, .faq-a ol { margin: 0 0 14px 20px; }
+.faq-a li { margin-bottom: 6px; }
+.faq-a strong { color: var(--ink); font-weight: 500; }
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What is Recall?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Recall is a reading companion that helps you keep what matters from every book: the ideas and themes worth holding on to. Each day you settle your mind with Clarity, read, then talk through one idea from your book with Recall."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How much time do I need to dedicate each day?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "About 7 minutes, plus your reading. Clarity takes 2 minutes and most Recall conversations take about 5. You choose how long you read."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is the difference between Clarity, Library, Recall and Discover?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "They're the four parts of your day with Recall: Clarity: a 2-minute breathing pause that settles your mind before you read. Library: your books, your reading timer and your progress. Recall: a short conversation about one idea from your book, so it stays with you. Discover: books, films and podcasts picked around your library, plus a daily New York Times bestseller."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I bring my books from Goodreads, StoryGraph, Readwise or another app?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. You can import your library in a few minutes: In the app or website you use now, find Export or Download your data. It's usually under Settings, Account or My Books. Download the file it gives you. Most apps export a .csv file. Send the file to your phone with AirDrop, email or iCloud. In Recall, tap your profile at the bottom right, then Profile > Import your library, and choose the file. Recall keeps your shelves, finish dates and page counts. Books already in your library are skipped. If your file doesn't import, email it to hello@readingrecall.com and we'll help."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How should I use the Recall feature?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "After you read, open Recall, pick your book and share an idea that stood out, or simply where you are. Recall asks a few questions that help you put the idea in your own words and connect it to your life. It explores up to 3 ideas a day, then rests on purpose, so your reading has room to settle."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How can I track my activity?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Tap your profile at the bottom right, then Activity. You'll see today's progress on each goal, the books you've read this year, and Your Rhythm: the days you showed up and the days you met your goals."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How can I change my goals?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Tap your profile at the bottom right, then Goals. Set how many minutes you want to read and Recall each day, and how many Clarity sessions you want. New goals start the next day, so today's progress stays as it is. Your yearly book goal can be changed twice a year. We recommend keeping it steady, but if you need another change, email hello@readingrecall.com."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How is Recall different from other reading apps?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Recall is built for what other reading apps leave out: keeping what matters from every book. Each day, one short conversation takes an idea from your book and puts it to work in your own life, so it stays with you long after the last page. There's nothing to highlight, log or organize, and it works with print books, ebooks and audiobooks. Goodreads and StoryGraph track what you read. Readwise saves your highlights. Fable runs book clubs. Bookshelf adds study tools to a tracker. These are all great too - but Recall helps the ideas stay with you."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is my reading private?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Your notes, chats and reading history belong to your account. We don't sell your personal data, and you can delete everything at any time. Our Privacy Policy has the details."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I delete my account?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "In the app, tap your profile at the bottom right, then Profile > Delete account. You can also do it at readingrecall.com/delete-account. Your account and its data are removed."
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MCN4ZFKN"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<nav>
+  <a class="nav-logo" href="/"><svg class="nav-logo-icon" width="16" height="25" viewBox="18 16 84 130" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><g stroke="currentColor" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"><path d="M47.5 117 C47.5 103 24 93 24 58 A36 36 0 0 1 96 58 C96 93 72.5 103 72.5 117"/><path d="M46 125 H74 M48.5 132 H71.5 M54.5 139 H65.5"/></g><path d="M50 117 V44 H60 A14 14 0 0 1 60 72 H56.5 L69.6 104.2 Q70 105.4 70 107 V117 M50 72 H56.5" stroke="var(--logo-filament, #C9A46C)" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Recall</a>
+  <a class="nav-back" href="/">← Back to site</a>
+</nav>
+
+<main>
+  <div class="doc-header">
+    <h1>Frequently asked questions</h1>
+  </div>
+
+  <div class="doc-intro">
+    Quick answers about Recall. Don't see yours? Write to us at <a href="mailto:hello@readingrecall.com">hello@readingrecall.com</a>. We read every message.
+  </div>
+
+  <div class="faq">
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">
+        What is Recall?
+        <svg class="faq-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg>
+      </button>
+      <div class="faq-a">
+        <p>Recall is a reading companion that helps you keep what matters from every book: the ideas and themes worth holding on to. Each day you settle your mind with Clarity, read, then talk through one idea from your book with Recall.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">
+        How much time do I need to dedicate each day?
+        <svg class="faq-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg>
+      </button>
+      <div class="faq-a">
+        <p>About 7 minutes, plus your reading. Clarity takes 2 minutes and most Recall conversations take about 5. You choose how long you read.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">
+        What is the difference between Clarity, Library, Recall and Discover?
+        <svg class="faq-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg>
+      </button>
+      <div class="faq-a">
+        <p>They're the four parts of your day with Recall:</p><ul><li><strong>Clarity:</strong> a 2-minute breathing pause that settles your mind before you read.</li><li><strong>Library:</strong> your books, your reading timer and your progress.</li><li><strong>Recall:</strong> a short conversation about one idea from your book, so it stays with you.</li><li><strong>Discover:</strong> books, films and podcasts picked around your library, plus a daily New York Times bestseller.</li></ul>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">
+        Can I bring my books from Goodreads, StoryGraph, Readwise or another app?
+        <svg class="faq-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg>
+      </button>
+      <div class="faq-a">
+        <p>Yes. You can import your library in a few minutes:</p><ol><li>In the app or website you use now, find Export or Download your data. It's usually under Settings, Account or My Books.</li><li>Download the file it gives you. Most apps export a .csv file.</li><li>Send the file to your phone with AirDrop, email or iCloud.</li><li>In Recall, tap your profile at the bottom right, then Profile &gt; Import your library, and choose the file.</li></ol><p>Recall keeps your shelves, finish dates and page counts. Books already in your library are skipped. If your file doesn't import, email it to <a href="mailto:hello@readingrecall.com">hello@readingrecall.com</a> and we'll help.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">
+        How should I use the Recall feature?
+        <svg class="faq-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg>
+      </button>
+      <div class="faq-a">
+        <p>After you read, open Recall, pick your book and share an idea that stood out, or simply where you are. Recall asks a few questions that help you put the idea in your own words and connect it to your life.</p><p>It explores up to 3 ideas a day, then rests on purpose, so your reading has room to settle.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">
+        How can I track my activity?
+        <svg class="faq-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg>
+      </button>
+      <div class="faq-a">
+        <p>Tap your profile at the bottom right, then Activity. You'll see today's progress on each goal, the books you've read this year, and Your Rhythm: the days you showed up and the days you met your goals.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">
+        How can I change my goals?
+        <svg class="faq-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg>
+      </button>
+      <div class="faq-a">
+        <p>Tap your profile at the bottom right, then Goals. Set how many minutes you want to read and Recall each day, and how many Clarity sessions you want. New goals start the next day, so today's progress stays as it is. Your yearly book goal can be changed twice a year. We recommend keeping it steady, but if you need another change, email <a href="mailto:hello@readingrecall.com">hello@readingrecall.com</a>.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">
+        How is Recall different from other reading apps?
+        <svg class="faq-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg>
+      </button>
+      <div class="faq-a">
+        <p>Recall is built for what other reading apps leave out: keeping what matters from every book. Each day, one short conversation takes an idea from your book and puts it to work in your own life, so it stays with you long after the last page. There's nothing to highlight, log or organize, and it works with print books, ebooks and audiobooks.</p><p>Goodreads and StoryGraph track what you read. Readwise saves your highlights. Fable runs book clubs. Bookshelf adds study tools to a tracker. These are all great too - but Recall helps the ideas stay with you.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">
+        Is my reading private?
+        <svg class="faq-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg>
+      </button>
+      <div class="faq-a">
+        <p>Yes. Your notes, chats and reading history belong to your account. We don't sell your personal data, and you can delete everything at any time. Our <a href="/privacy">Privacy Policy</a> has the details.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">
+        How do I delete my account?
+        <svg class="faq-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg>
+      </button>
+      <div class="faq-a">
+        <p>In the app, tap your profile at the bottom right, then Profile &gt; Delete account. You can also do it at <a href="/delete-account">readingrecall.com/delete-account</a>. Your account and its data are removed.</p>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <span>© 2026 Reading Recall. All&nbsp;rights&nbsp;reserved.</span>
+  <span><a href="/privacy">Privacy Policy</a> &nbsp;·&nbsp; <a href="/terms">Terms of Use</a> &nbsp;·&nbsp; <a href="/faq">FAQ</a> &nbsp;·&nbsp; <a href="/support">Contact</a></span>
+</footer>
+
+<script>
+document.querySelectorAll('.faq-q').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const item = btn.closest('.faq-item');
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => {
+      i.classList.remove('open');
+      i.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+    });
+    if (!isOpen) {
+      item.classList.add('open');
+      btn.setAttribute('aria-expanded', 'true');
+    }
+  });
+});
+</script>
+
+</body>
+</html>
